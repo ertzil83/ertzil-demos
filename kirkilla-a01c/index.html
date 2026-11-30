@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kirkilla Enea Jatetxea · Zarautz · Propuesta</title>
+<style>
+@font-face{font-family:'Forum';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/f1.woff2) format('woff2')}@font-face{font-family:'Montserrat';font-style:normal;font-weight:300;font-display:swap;src:url(fonts/f2.woff2) format('woff2')}@font-face{font-family:'Montserrat';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/f3.woff2) format('woff2')}@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/f4.woff2) format('woff2')}@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/f5.woff2) format('woff2')}
+
+:root{--ink:#16130f;--ink2:#211c17;--stone:#f2ede5;--paper:#faf7f2;--wood:#9b6b43;--mute:#6f655b;--green:#87AD83;--green2:#6D8F6A;--green3:#A2C99E;--line:#e3dbcf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:300 16.5px/1.7 Montserrat,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,16px)}
+.prop{background:#000;color:#ddd;font-size:12.5px;text-align:center;padding:7px 12px}.prop b{color:var(--green3)}
+header{position:sticky;top:0;z-index:20;background:#16130ff0;backdrop-filter:blur(8px);color:var(--stone)}
+.nav{display:flex;align-items:center;gap:20px;min-height:64px}
+.brand{margin-right:auto;text-decoration:none;line-height:1}
+.brand b{display:block;font:400 23px/1 Forum,serif;letter-spacing:.08em;text-transform:uppercase}
+.brand small{display:block;font:500 10px Montserrat,sans-serif;letter-spacing:.5em;color:#c9bfb2;margin-top:4px;text-transform:lowercase}
+.links{display:flex;gap:20px}.links a{text-decoration:none;font-size:14px;color:#d9d0c4}.links a:hover{color:#fff}
+.lang{display:flex;gap:2px;padding:2px}
+.lang button{background:none;border:0;color:#d9d0c4;font:600 12px Montserrat,sans-serif;padding:6px 8px;min-height:34px;border-radius:3px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--stone);color:var(--ink)}
+.status{font-size:12px;padding:4px 0;white-space:nowrap;background:#ffffff1a}
+.status.on::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green3);margin-right:6px;vertical-align:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:3px;font:600 15px Montserrat,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.c{background:var(--green2);color:#fff}.btn.c:hover{background:#5c7c59}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffffb0}
+.btn.d{background:var(--ink);color:#fff}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--green3);outline-offset:2px}
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:#fff;background:#111}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000d 0%,#0009 40%,#0000 75%),linear-gradient(0deg,#000a,#0000 45%)}
+.hero .wrap{position:relative;width:100%;padding-bottom:clamp(36px,7vw,84px)}
+h1{font:400 clamp(44px,7vw,84px)/1 Forum,serif;margin:0 0 18px;max-width:12ch;text-wrap:balance}
+h2{font:400 clamp(34px,4.6vw,54px)/1.05 Forum,serif;margin:0 0 14px;text-wrap:balance}
+h3{font:400 26px/1.15 Forum,serif;margin:0 0 6px}
+.hero p.lead{font-size:clamp(17px,1.5vw,19px);max-width:46ch;color:#eee6dc;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+section{padding:clamp(56px,8vw,112px) 0}
+.lead2{color:var(--mute);font-size:18px;max-width:60ch;margin:0 0 30px}
+/* historia */
+.hist{background:var(--ink);color:var(--stone)}
+.hist .lead2{color:#c9bfb2}
+.hgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.hpics{position:sticky;top:96px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hpics figure{margin:0;border-radius:2px;overflow:hidden}.hpics img{width:100%;height:100%;object-fit:cover;display:block}
+.hpics .big{grid-column:1/-1;aspect-ratio:4/3}.hpics .sm{aspect-ratio:3/4}
+.hpics figcaption{font-size:12px;color:#a99f93;padding-top:6px}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+
+.tl li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:0 24px;padding:20px 0;border-top:1px solid #ffffff1f}.tl li>*{grid-column:2}.tl .yr{grid-column:1;grid-row:1/span 2}
+.tl .yr{font:400 19px/1.3 Forum,serif;color:var(--green3);padding-top:3px}
+.tl h3{color:#fff;margin-top:2px}.tl p{margin:0;color:#d4cbc0}
+.pullf{margin:6px 0 34px;border-left:3px solid var(--green);padding-left:18px}.pullf figcaption{font-size:13px;color:#a99f93;letter-spacing:.04em;margin-top:8px}.pullf figcaption::before{content:"— "}
+.pull{font:400 clamp(24px,2.6vw,31px)/1.3 Forum,serif;color:#fff;margin:0}
+/* cocina */
+.kgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center}
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(110px,13vw,170px);gap:10px}
+.mosaic figure{margin:0;border-radius:2px;overflow:hidden}.mosaic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.mosaic figure:hover img{transform:scale(1.04)}
+.mosaic .t{grid-row:span 2}.mosaic{grid-auto-flow:dense}
+/* carta */
+.carta{background:var(--stone)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.tab{background:none;border:0;font:600 15px Montserrat,sans-serif;color:var(--mute);padding:12px 14px;min-height:46px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab[aria-selected=true]{color:var(--ink);border-color:var(--green)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:20px}
+.chip{border:1px solid #cfc5b7;background:var(--paper);color:var(--ink);border-radius:3px;padding:0 14px;min-height:40px;font:500 14px Montserrat,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--green2);color:#fff;border-color:var(--green2)}
+.search{flex:1 1 200px;max-width:280px;position:relative}
+.search input{width:100%;font:16px Montserrat,sans-serif;padding:9px 14px;border:1px solid #cfc5b7;border-radius:3px;background:var(--paper);min-height:42px}
+.range{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
+.range input{width:130px;accent-color:var(--green2)}
+.range output{font-weight:600;color:var(--ink);min-width:44px}
+.mcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px 48px}
+.cat{font:400 15px Forum,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--green2);margin:8px 0 2px;grid-column:1/-1}
+.dish{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.dish .n{font:400 20px/1.3 Forum,serif}
+.dish .p{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish .m{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px;font-size:12px;color:var(--mute)}
+.tg{color:var(--green2)}.tg+.tg::before{content:"· ";color:var(--mute)}
+.empty{color:var(--mute);padding:20px 0}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+.menubox{background:var(--paper);border-top:1px solid var(--ink);padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}
+.menubox ol{margin:0;padding-left:22px;columns:2;column-gap:28px}.menubox li{font:400 19px/1.45 Forum,serif;margin-bottom:6px;break-inside:avoid}
+.price{font:400 58px/1 Forum,serif;color:var(--green2)}.price small{font:500 14px Montserrat,sans-serif;color:var(--mute);display:block;margin-top:6px}
+.courses{display:flex;gap:12px;margin:14px 0}.courses div{flex:1;border-left:1px solid var(--line);padding:4px 12px}.courses b{display:block;font:400 32px Forum,serif;color:var(--green2)}
+/* reservas */
+.res{background:var(--green2);color:#fff}.res .lead2{color:#eef4ec;max-width:46ch}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.btn.big{min-height:60px;padding:0 30px;font-size:18px;background:#fff;color:var(--ink)}.btn.big:hover{background:var(--stone)}
+.rnote{font-size:14px;color:#e3eedf;margin:14px 0 0}
+.hbox{border-top:1px solid #ffffff66;padding-top:18px}.hbox h3{color:#fff;margin-bottom:6px}
+.res .hours td{border-color:#ffffff33}.res .hours tr.today td{color:#fff;font-weight:600}.res .hours tr.today td:first-child::before{content:'● ';color:var(--green3)}
+.hours{width:100%;border-collapse:collapse;margin-top:8px}.hours td{padding:10px 0;border-bottom:1px solid var(--line)}.hours td+td{text-align:right}
+.hours tr.today td{color:var(--green2);font-weight:600}
+input,select,textarea{font:16px Montserrat,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:3px;background:var(--paper);color:var(--ink);min-height:46px;width:100%}
+/* premios */
+.awards{display:flex;flex-wrap:wrap;gap:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
+.aw{flex:1 1 260px;padding:0 24px;border-left:1px solid var(--line)}.aw:first-child{border-left:0;padding-left:0}
+.aw b{display:block;font:400 21px/1.25 Forum,serif;margin:0 0 2px}.aw span{color:var(--mute);font-size:14px}
+.aw .ic{font-size:13px;color:var(--mute)}
+/* contacto */
+.contact{background:var(--ink);color:var(--stone)}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.contact h3{color:var(--green3)}
+.social{display:grid;gap:10px}.social a{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#e9e2d8;min-height:44px}.social svg{flex:none;width:40px;height:40px;padding:9px;border-radius:50%;background:#ffffff14;border:1px solid #ffffff2e;color:#fff}.social a:hover svg{background:var(--green2);border-color:var(--green2)}
+.awsec{padding:clamp(40px,5vw,64px) 0}.awsec h2{font-size:clamp(26px,3vw,34px);margin-bottom:18px}.contact p{color:#d4cbc0;margin:0 0 6px}
+footer{background:#0d0b09;color:#9b9186;font-size:12.5px;padding:24px 0}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.langsel{position:relative}
+.lsel{appearance:none;-webkit-appearance:none;font:500 14px Montserrat,sans-serif;color:var(--stone);background:#ffffff14 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23d9d0c4' fill='none' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center;border:1px solid #ffffff2e;border-radius:3px;padding:8px 32px 8px 12px;min-height:40px;cursor:pointer}
+.lsel option{color:#16130f}
+.burger{display:none;width:44px;height:44px;border-radius:3px;border:1px solid #ffffff2e;background:#ffffff14;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.burger i{display:block;width:20px;height:2px;background:var(--stone);border-radius:2px}
+.scrim{position:fixed;inset:0;background:#000a;z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(86vw,360px);z-index:41;background:var(--ink);color:var(--stone);padding:18px 22px 28px;display:flex;flex-direction:column;gap:22px;transform:translateX(100%);transition:transform .3s ease;overflow-y:auto}
+body.menu-open .scrim{opacity:1;pointer-events:auto}body.menu-open .drawer{transform:none}
+.dtop{display:flex;align-items:center;justify-content:space-between}.dtop .brand b{font-size:21px}
+.dclose{width:44px;height:44px;border-radius:3px;border:1px solid #ffffff2e;background:none;color:var(--stone);font-size:18px;cursor:pointer}
+.dnav{display:flex;flex-direction:column}.dnav a{font:400 28px/1.2 Forum,serif;text-decoration:none;padding:12px 0;border-bottom:1px solid #ffffff1a}
+.dlang{display:grid;gap:8px;font-size:13px;color:#c9bfb2}
+.dlbtns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.dlbtns button{min-height:46px;border-radius:3px;border:1px solid #ffffff2e;background:#ffffff0d;color:var(--stone);font:600 14px Montserrat,sans-serif;cursor:pointer}
+.dlbtns button[aria-pressed=true]{background:var(--green2);border-color:var(--green2);color:#fff}
+.daddr{font-size:13px;color:#a99f93;margin:0}
+.fab{position:fixed;right:16px;bottom:16px;z-index:15;display:inline-flex;box-shadow:0 6px 18px #0004;transition:opacity .25s,transform .25s}
+.fab.hide{opacity:0;transform:translateY(16px);pointer-events:none}
+@media(max-width:980px){.burger{display:inline-flex}.langsel,.status{display:none}}
+@media(prefers-reduced-motion:reduce){.drawer,.scrim,.fab{transition:none}}
+
+
+.hc{position:relative;overflow:hidden;min-height:min(calc(100vh - 100px),860px);display:flex;align-items:center;text-align:center;color:#fff;background:#16130f}
+.hc::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at center,#16130f80 0%,#16130fcc 80%)}
+.hc .wrap{position:relative;z-index:2;width:100%;padding-top:48px;padding-bottom:40px}
+.hc-small{font:400 15px Forum,serif;letter-spacing:.9em;text-transform:lowercase;color:#d4cbc0;margin:0 0 6px;padding-left:.9em}
+.hc-name{font:400 clamp(50px,10vw,132px)/.95 Forum,serif;letter-spacing:.06em;text-transform:uppercase;margin:0}
+.hc-where{font-size:14px;letter-spacing:.04em;color:#d4cbc0;margin:22px 0 10px}
+.hc-sub{font-size:clamp(26px,3vw,38px)!important;max-width:24ch!important;margin:0 auto 28px!important;color:#eee6dc}
+.hc .btns{justify-content:center}.hc-note{font-size:13px;color:#cfc6ba;margin:26px 0 0}
+.he-slides{position:absolute;inset:0}
+.he-slides i{position:absolute;inset:0;background:center/cover;opacity:0;animation:fade 30s infinite}
+.he-slides i:nth-child(1){opacity:1;animation-delay:0s}.he-slides i:nth-child(2){animation-delay:6s}.he-slides i:nth-child(3){animation-delay:12s}.he-slides i:nth-child(4){animation-delay:18s}.he-slides i:nth-child(5){animation-delay:24s}
+@keyframes fade{0%{opacity:0;transform:scale(1.06)}4%{opacity:1}20%{opacity:1}24%{opacity:0;transform:scale(1)}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.he-slides i{animation:none}.he-slides i:not(:first-child){display:none}}
+@media(max-width:980px){.links{display:none}}
+@media(max-width:860px){.hgrid,.kgrid,.rgrid,.menubox{grid-template-columns:minmax(0,1fr)}.hpics{position:static}.cgrid{grid-template-columns:minmax(0,1fr)}.menubox ol{columns:1}.status{display:none}}
+@media(max-width:560px){.tl li{grid-template-columns:minmax(0,1fr)}.tl .yr{grid-column:1;grid-row:auto}.tl li>*{grid-column:1}.aw{flex-basis:100%;border-left:0;padding:0}.mosaic{grid-template-columns:1fr 1fr}.mosaic .t{grid-row:span 1}}
+@media(prefers-reduced-motion:reduce){.mosaic img{transition:none}}
+</style>
+</head>
+<body>
+<div class="prop"><span class="propt"><b data-i="propB"></b> · <span data-i="propT"></span></span></div>
+<header><div class="wrap nav">
+  <a class="brand" href="#top"><b>Kirkilla Enea</b><small>jatetxea</small></a>
+  <nav class="links" aria-label="Menú">
+    <a href="#historia" data-i="hiEy"></a><a href="#cocina" data-i="kEy"></a><a href="#carta" data-i="cEy"></a><a href="#reservar" data-i="rEy"></a><a href="#contacto" data-i="nCont"></a>
+  </nav>
+  <span class="status" id="status"></span>
+  <label class="langsel"><span class="sr" data-i="langL"></span><select class="lsel" aria-label="Hizkuntza / Idioma"><option value="eu">Euskara</option><option value="es">Castellano</option><option value="en">English</option><option value="fr">Français</option></select></label>
+  <button class="burger" type="button" aria-controls="drawer" aria-expanded="false"><span class="sr" data-i="nMenu"></span><i></i><i></i><i></i></button>
+</div></header>
+
+<div id="top">
+<div class="hc"><div class="he-slides" aria-hidden="true"><i data-bg="K4"></i><i data-bg="K10"></i><i data-bg="K16"></i><i data-bg="K12"></i><i data-bg="K9"></i></div>
+<div class="wrap">
+  <p class="hc-small">jatetxea</p>
+  <p class="hc-name">Kirkilla Enea</p>
+  <p class="hc-where" data-i="hEy"></p>
+  <h1 class="hc-sub" id="tagline"></h1>
+  <div class="btns"><a class="btn c" href="#reservar" data-i="bRes"></a><a class="btn o" href="#carta" data-i="bCarta"></a></div>
+  <p class="hc-note" data-i="hNote"></p>
+</div></div>
+</div>
+
+
+<section class="hist" id="historia"><div class="wrap">
+  <h2 data-i="hiT"></h2>
+  <p class="lead2" data-i="hiP"></p>
+  <div class="hgrid">
+    <div class="hpics">
+      <figure class="big"><img data-img="K1" alt="Julen Olazabal y Xabier Zabala" style="object-position:center 30%"></figure>
+      <figure class="sm"><img loading="lazy" data-img="K19" alt="Pared de piedra del comedor original"></figure>
+      <figure class="sm"><img loading="lazy" data-img="K7" alt="Kirkilla Enea grabado en madera"></figure>
+    </div>
+    <div>
+      <figure class="pullf"><blockquote class="pull" data-i="pull"></blockquote><figcaption data-i="pullSrc"></figcaption></figure>
+      <ol class="tl" id="tl"></ol>
+    </div>
+  </div>
+</div></section>
+
+<section id="cocina"><div class="wrap kgrid">
+  <div>
+    <h2 data-i="kT"></h2>
+    <p class="lead2" data-i="kP"></p>
+  </div>
+  <div class="mosaic">
+    <figure class="t"><img data-img="K10" alt="Carne a la parrilla"></figure>
+    <figure><img data-img="K16" alt="Plato de Kirkilla Enea" loading="lazy"></figure>
+    <figure><img data-img="K12" alt="Plato de Kirkilla Enea" loading="lazy"></figure>
+    <figure><img data-img="K9" alt="Plato de Kirkilla Enea" loading="lazy"></figure>
+    <figure><img data-img="K17" alt="Plato de Kirkilla Enea" loading="lazy"></figure>
+    <figure><img data-img="K11" alt="Plato de Kirkilla Enea" loading="lazy"></figure>
+    <figure><img data-img="K14" alt="Plato de Kirkilla Enea" loading="lazy"></figure>
+    <figure><img data-img="K15" alt="Plato de Kirkilla Enea" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section class="carta" id="carta"><div class="wrap">
+  <h2 data-i="cT"></h2>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div id="panel"></div>
+</div></section>
+
+<section id="reservar" class="res"><div class="wrap rgrid">
+  <div>
+    <h2 data-i="rT"></h2>
+    <p class="lead2" data-i="rP"></p>
+    <a class="btn c big" href="tel:+34943131982"><span data-i="rCall"></span>· 943 13 19 82</a>
+    <p class="rnote" data-i="rOnly"></p>
+  </div>
+  <div class="hbox">
+    <h3 data-i="hoursT"></h3>
+    <table class="hours" id="hours"></table>
+    <p class="rnote" data-i="hoursN"></p>
+  </div>
+</div></section>
+
+<section class="awsec"><div class="wrap">
+  <h2 data-i="aT"></h2>
+  <div class="awards" id="awards"></div>
+</div></section>
+
+<section class="contact" id="contacto"><div class="wrap cgrid">
+  <div><h3 data-i="ctWhere"></h3><p>Santa Marina kalea 12</p><p>20800 Zarautz, Gipuzkoa</p><p><a href="https://maps.google.com/?q=Kirkilla+Enea+Santa+Marina+12+Zarautz" rel="noopener" data-i="ctMap"></a></p></div>
+  <div><h3 data-i="ctRes"></h3><p><a href="tel:+34943131982">943 13 19 82</a></p><p data-i="ctPhone"></p></div>
+  <div><h3 data-i="ctFollow"></h3><div class="social"><a href="https://www.instagram.com/kirkilla_enea" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg><span>@kirkilla_enea</span></a><a href="https://www.facebook.com/people/Kirkilla-Enea-Jatexea" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4V10.5H7.8v3h2.6V21z"/></svg><span>Kirkilla Enea Jatetxea</span></a></div></div>
+</div></section>
+<footer><div class="wrap" data-i="foot"></div></footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="dtop"><span class="brand"><b>Kirkilla Enea</b><small>jatetxea</small></span><button class="dclose" type="button" id="dclose"><span class="sr" data-i="nClose"></span>✕</button></div>
+  <nav class="dnav"><a href="#historia" data-i="hiEy"></a><a href="#cocina" data-i="kEy"></a><a href="#carta" data-i="cEy"></a><a href="#reservar" data-i="rEy"></a><a href="#contacto" data-i="nCont"></a></nav>
+  <div class="dlang"><span data-i="langL"></span><div class="dlbtns" role="group"><button type="button" data-l="eu">EUS</button><button type="button" data-l="es">ES</button><button type="button" data-l="en">EN</button><button type="button" data-l="fr">FR</button></div></div>
+  <p class="daddr">Santa Marina kalea 12 · Zarautz</p>
+</aside>
+<a class="btn c fab" href="tel:+34943131982" data-i="fab"></a>
+
+<script>const IMG={K1:"img/9b18d006.webp",K10:"img/29ab2c7d.webp",K11:"img/493ba33e.webp",K12:"img/8913a174.webp",K14:"img/c5c4e29e.webp",K15:"img/9d68274d.webp",K16:"img/b2b37be5.webp",K17:"img/1c0e648a.webp",K19:"img/c4afc1d3.webp",K4:"img/30f27026.webp",K7:"img/07a092f5.webp",K9:"img/0d1f631b.webp"};</script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('img[data-img]').forEach(i=>i.src=IMG[i.dataset.img]);$$('[data-bg]').forEach(e=>e.style.backgroundImage='url('+IMG[e.dataset.bg]+')');
+let L='es';
+const T={
+propB:{eu:'Webgune-proposamena',es:'Propuesta de web',en:'Website proposal',fr:'Proposition de site web'},
+propT:{eu:'Ertzilek Kirkilla Enearentzat prestatua · ez da webgune ofiziala',es:'preparada por Ertzil para Kirkilla Enea · no es la web oficial',en:'prepared by Ertzil for Kirkilla Enea · not the official website',fr:'préparée par Ertzil pour Kirkilla Enea · ce n’est pas le site officiel'},nCont:{eu:'Kontaktua',es:'Contacto',en:'Contact',fr:'Contact'},
+hEy:{eu:'Santa Marina kalea 12, Zarautz',es:'Santa Marina kalea 12, Zarautz',en:'Santa Marina kalea 12, Zarautz',fr:'Santa Marina kalea 12, Zarautz'},
+hNote:{eu:'1983tik familia berarena · Eguzki bat Repsol Gidan',es:'De la misma familia desde 1983 · Un Sol en la Guía Repsol',en:'Same family since 1983 · One Sun in the Repsol Guide',fr:'La même famille depuis 1983 · Un Soleil au Guide Repsol'},
+bRes:{eu:'Mahaia erreserbatu',es:'Reservar mesa',en:'Book a table',fr:'Réserver une table'},bCarta:{eu:'Karta ikusi',es:'Ver la carta',en:'See the menu',fr:'Voir la carte'},
+hiEy:{eu:'Gure etxea',es:'Nuestra casa',en:'Our house',fr:'Notre maison'},
+hiT:{eu:'Biltegi bat, sagardotegi bat, familia oso bat',es:'Un almacén, una sidrería y toda una familia',en:'A warehouse, a cider house and a whole family',fr:'Un entrepôt, une cidrerie et toute une famille'},
+hiP:{eu:'Kirkilla Enea ez zen jatetxe gisa jaio. Ameztoy-Alfaro familiaren etxea zen, eta lau hamarkadatan zehar sukaldaritza eta familia batera hazi dira.',es:'Kirkilla Enea no nació como restaurante. Era la casa de la familia Ameztoy-Alfaro, y durante cuatro décadas la cocina y la familia han crecido juntas.',en:'Kirkilla Enea wasn’t born a restaurant. It was the Ameztoy-Alfaro family home, and for four decades the kitchen and the family have grown up together.',fr:'Kirkilla Enea n’est pas né restaurant. C’était la maison de la famille Ameztoy-Alfaro, et depuis quatre décennies la cuisine et la famille ont grandi ensemble.'},
+pull:{eu:'«Hitzik gabeko show cooking bat»',es:'«Un show cooking sin palabras»',en:'“A show cooking without words”',fr:'« Un show cooking sans paroles »'},
+pullSrc:{eu:'Aitzol Zugasti · Noticias de Álava, 2023',es:'Aitzol Zugasti · Noticias de Álava, 2023',en:'Aitzol Zugasti · Noticias de Álava, 2023',fr:'Aitzol Zugasti · Noticias de Álava, 2023'},
+kEy:{eu:'Sukaldea',es:'La cocina',en:'The kitchen',fr:'La cuisine'},
+kT:{eu:'Hurbiltasuna eta sasoia',es:'Cercanía y temporada',en:'Local and seasonal',fr:'Proximité et saison'},
+kP:{eu:'Xabier Zabalak gertuko produktuak lantzen ditu, maitasunez: fruta eta barazkiak egunero erosten dira Zarautzko merkatuan. Bi jangela daude: jatorrizkoa, harrizko hormekin, eta berriagoa eta modernoagoa. Sukaldea bistan dago, eta lasaitasuna da nagusi.',es:'Xabier Zabala trabaja con cariño el producto de cercanía: la fruta y la verdura se compran cada día en el mercado de Zarautz. Hay dos comedores: el original, con sus paredes de piedra, y otro más actual. La cocina está a la vista, y lo que se respira es calma.',en:'Xabier Zabala cooks local produce with care: fruit and vegetables are bought every day at the Zarautz market. There are two dining rooms: the original one, with its stone walls, and a more modern one. The kitchen is in full view, and the mood is calm.',fr:'Xabier Zabala travaille avec soin les produits locaux : fruits et légumes sont achetés chaque jour au marché de Zarautz. Deux salles : l’originale, aux murs de pierre, et une plus actuelle. La cuisine est ouverte, et il y règne le calme.'},
+cEy:{eu:'Karta eta menuak',es:'Carta y menús',en:'Menu & set menus',fr:'Carte et menus'},
+cT:{eu:'Zer jan nahi duzu gaur?',es:'¿Qué te apetece hoy?',en:'What do you feel like today?',fr:'Qu’est-ce qui vous fait envie aujourd’hui ?'},
+rEy:{eu:'Erreserbak',es:'Reservas',en:'Bookings',fr:'Réservations'},
+rT:{eu:'Gorde zure mahaia',es:'Guarda tu mesa',en:'Save your table',fr:'Gardez votre table'},
+rCall:{eu:'Deitu',es:'Llamar',en:'Call',fr:'Appeler'},
+rOnly:{eu:'Erreserbak telefonoz bakarrik.',es:'Las reservas se hacen solo por teléfono.',en:'Bookings by phone only.',fr:'Réservations uniquement par téléphone.'},
+hoursT:{eu:'Ordutegia',es:'Horario',en:'Opening hours',fr:'Horaires'},
+hoursN:{eu:'Eguerdian asteartetik igandera; gauez, ostiral eta larunbatetan. Astelehenetan itxita.',es:'Mediodías de martes a domingo; noches, viernes y sábado. Lunes cerrado.',en:'Lunch Tuesday to Sunday; dinner Friday and Saturday. Closed on Mondays.',fr:'Le midi du mardi au dimanche ; le soir, vendredi et samedi. Fermé le lundi.'},
+langL:{eu:'Hizkuntza',es:'Idioma',en:'Language',fr:'Langue'},nMenu:{eu:'Menua',es:'Menú',en:'Menu',fr:'Menu'},nClose:{eu:'Itxi',es:'Cerrar',en:'Close',fr:'Fermer'},
+rP:{eu:'Askotan beteta egoten gara, batez ere asteburuetan. Deitu eta mahaia bilatuko dizugu.',es:'Solemos estar llenos, sobre todo los fines de semana. Llámanos y te buscamos mesa.',en:'We’re often full, especially at weekends. Give us a call and we’ll find you a table.',fr:'Nous sommes souvent complets, surtout le week-end. Appelez-nous et nous vous trouverons une table.'},fTime:{eu:'Ordua',es:'Hora',en:'Time',fr:'Heure'},fPax:{eu:'Pertsonak',es:'Personas',en:'Guests',fr:'Personnes'},fMenu:{eu:'Zer nahi duzu?',es:'¿Qué te apetece?',en:'What would you like?',fr:'Vous souhaitez…'},
+fName:{eu:'Izena',es:'Nombre',en:'Name',fr:'Nom'},fTel:{eu:'Telefonoa',es:'Teléfono',en:'Phone',fr:'Téléphone'},fNote:{eu:'Oharrak (alergiak, ospakizuna…)',es:'Comentarios (alergias, celebración…)',en:'Notes (allergies, celebration…)',fr:'Remarques (allergies, fête…)'},
+fSend:{eu:'Erreserba eskatu',es:'Solicitar reserva',en:'Request booking',fr:'Demander une réservation'},
+aT:{eu:'Bidean jasotakoa',es:'Lo que nos han reconocido',en:'Along the way',fr:'En chemin'},
+ctWhere:{eu:'Non gaude',es:'Dónde estamos',en:'Find us',fr:'Nous trouver'},ctMap:{eu:'Google Maps-en ikusi →',es:'Ver en Google Maps →',en:'Open in Google Maps →',fr:'Ouvrir dans Google Maps →'},
+ctRes:{eu:'Erreserbak',es:'Reservas',en:'Bookings',fr:'Réservations'},ctPhone:{eu:'Asteartetik igandera, eguerdian · ostiral eta larunbat gauetan',es:'Martes a domingo a mediodía · viernes y sábado por la noche',en:'Tuesday to Sunday lunch · Friday & Saturday dinner',fr:'Du mardi au dimanche midi · vendredi et samedi soir'},
+ctFollow:{eu:'Jarraitu',es:'Síguenos',en:'Follow us',fr:'Suivez-nous'},
+foot:{eu:'Ertzilek prestatutako diseinu-proposamena. Karta eta prezioak kirkilla.com-etik hartuak (2026ko azaroa). Argazkiak: Kirkilla Enea. Historia: Guía Repsol, Noticias de Álava (2023) eta kirkilla.com.',es:'Propuesta de diseño preparada por Ertzil. Carta y precios tomados de kirkilla.com (noviembre de 2026). Fotos: Kirkilla Enea. Historia: Guía Repsol, Noticias de Álava (2023) y kirkilla.com.',en:'Design proposal by Ertzil. Menu and prices from kirkilla.com (November 2026). Photos: Kirkilla Enea. History: Guía Repsol, Noticias de Álava (2023) and kirkilla.com.',fr:'Proposition de design par Ertzil. Carte et prix issus de kirkilla.com (novembre 2026). Photos : Kirkilla Enea. Histoire : Guía Repsol, Noticias de Álava (2023) et kirkilla.com.'},
+fab:{eu:'Deitu',es:'Llamar',en:'Call',fr:'Appeler'}
+};
+const TL=[
+ {y:{eu:'1983 baino lehen',es:'Antes de 1983',en:'Before 1983',fr:'Avant 1983'},h:{eu:'Schuss biltegia',es:'El almacén de Schuss',en:'The Schuss warehouse',fr:'L’entrepôt Schuss'},p:{eu:'Lokala biltegia zen: Romeroren aitak Schuss edari ezaguna banatzen zuen handik. Ama, berriz, Zarautzko arraindegi batean aritzen zen.',es:'El local era un almacén: desde allí el padre de Romero repartía la popular bebida Schuss, mientras la ama llevaba una pescadería en Zarautz.',en:'The building was a warehouse, from where Romero’s father distributed the popular Schuss soft drink, while her mother ran a fishmonger’s in Zarautz.',fr:'Le local était un entrepôt d’où le père de Romero distribuait la boisson Schuss, tandis que sa mère tenait une poissonnerie à Zarautz.'}},
+ {y:{eu:'1983ko abuztuaren 4a',es:'4 de agosto de 1983',en:'4 August 1983',fr:'4 août 1983'},h:{eu:'Kupelak eta txuleta',es:'Kupelas y txuleta',en:'Barrels and txuleta',fr:'Tonneaux et txuleta'},p:{eu:'Romero eta Ricardo Ameztoy anai-arrebek irekitzen dute Kirkilla Enea, sagardotegi itxurako kupelekin eta garaiko platerekin: txuleta, bakailao tortilla…',es:'Los hermanos Romero y Ricardo Ameztoy abren Kirkilla Enea con kupelas al estilo sidrería y los platos de la época: txuleta, tortilla de bacalao…',en:'Siblings Romero and Ricardo Ameztoy open Kirkilla Enea with cider-house barrels and the classics of the day: txuleta steak, salt-cod omelette…',fr:'Romero et Ricardo Ameztoy ouvrent Kirkilla Enea avec des tonneaux façon cidrerie et les classiques de l’époque : txuleta, omelette à la morue…'}},
+ {y:{eu:'Hurrengo hamarkadak',es:'Las décadas siguientes',en:'The following decades',fr:'Les décennies suivantes'},h:{eu:'Romero eta «Paxo»',es:'Romero y «Paxo»',en:'Romero and “Paxo”',fr:'Romero et « Paxo »'},p:{eu:'Iñaki Olazabal «Paxo», etxekoandrearen senarra, gehitzen da. Senar-emazteek 40 urtez gidatu dute etxea, mimo handiz.',es:'Se incorpora Iñaki Olazabal, «Paxo», marido de la etxekoandre. El matrimonio dirige la casa con mimo durante 40 años.',en:'Iñaki “Paxo” Olazabal, Romero’s husband, joins. The couple run the house with great care for 40 years.',fr:'Iñaki « Paxo » Olazabal, le mari de Romero, rejoint la maison. Le couple la dirige avec soin pendant 40 ans.'}},
+ {y:{eu:'Xabier iristen da',es:'Llega Xabier',en:'Xabier arrives',fr:'Arrivée de Xabier'},h:{eu:'Durangoko sukaldaria',es:'Un cocinero de Durango',en:'A cook from Durango',fr:'Un cuisinier de Durango'},p:{eu:'Xabier Zabala 21 urterekin sartu zen. Leioako ostalaritza eskolan eta Aialan (Karlos Arguiñano) ikasia, eta Berasategui, Arzak eta Eneko Atxaren sukaldeetan ikasle ibilia, hamabost urte baino gehiago daramatza suen aurrean.',es:'Xabier Zabala entra con 21 años. Formado en la escuela de hostelería de Leioa y en Aiala (Karlos Arguiñano), y con aprendizajes junto a Berasategui, Arzak y Eneko Atxa, lleva más de quince años al frente de los fogones.',en:'Xabier Zabala joins at 21. Trained at the Leioa catering school and at Aiala (Karlos Arguiñano), with stints alongside Berasategui, Arzak and Eneko Atxa, he has led the kitchen for over fifteen years.',fr:'Xabier Zabala arrive à 21 ans. Formé à l’école hôtelière de Leioa et à Aiala (Karlos Arguiñano), passé par les cuisines de Berasategui, Arzak et Eneko Atxa, il dirige les fourneaux depuis plus de quinze ans.'}},
+ {y:{eu:'Gaur',es:'Hoy',en:'Today',fr:'Aujourd’hui'},h:{eu:'Bigarren belaunaldia',es:'La segunda generación',en:'The second generation',fr:'La deuxième génération'},p:{eu:'Julen Olazabal Ameztoyk, Leioan ikasiak, familiaren ondareari eusten dio aretoan eta upategian. Repsol Gidak Eguzki bat eman dio etxeari.',es:'Julen Olazabal Ameztoy, formado en Leioa, continúa el legado familiar en la sala y la bodega. La Guía Repsol ha reconocido la casa con un Sol.',en:'Julen Olazabal Ameztoy, trained in Leioa, carries on the family legacy in the dining room and the cellar. The Repsol Guide has awarded the house one Sun.',fr:'Julen Olazabal Ameztoy, formé à Leioa, perpétue l’héritage familial en salle et en cave. Le Guide Repsol a distingué la maison d’un Soleil.'}}];
+const CAT={start:{eu:'Hasteko',es:'Para empezar',en:'To start',fr:'Pour commencer'},main:{eu:'Itsasotik eta lehorretik',es:'Del mar y de la tierra',en:'From the sea and the land',fr:'De la mer et de la terre'},des:{eu:'Postreak',es:'Postres',en:'Desserts',fr:'Desserts'}};
+const TAG={mar:{eu:'Itsasotik',es:'Del mar',en:'Sea',fr:'Mer'},tierra:{eu:'Lehorretik',es:'De la tierra',en:'Land',fr:'Terre'},huerta:{eu:'Baratzetik',es:'De la huerta',en:'Garden',fr:'Potager'},share:{eu:'Partekatzeko',es:'Para compartir',en:'To share',fr:'À partager'},unit:{eu:'Unitateko',es:'Por unidad',en:'Per piece',fr:'À la pièce'},sweet:{eu:'Gozoa',es:'Dulce',en:'Sweet',fr:'Sucré'}};
+const D=[
+['start',8,['tierra','unit'],{es:'Pan, jamón, aceite, ajo y tomate',eu:'Ogia, urdaiazpikoa, olioa, baratxuria eta tomatea',en:'Bread, ham, olive oil, garlic and tomato',fr:'Pain, jambon, huile d’olive, ail et tomate'}],
+['start',23.5,['tierra'],{es:'Tarrina de foie, pan de orejones, manzana y mantequilla',eu:'Foie terrina, orejoi ogia, sagarra eta gurina',en:'Foie gras terrine, dried apricot bread, apple and butter',fr:'Terrine de foie gras, pain aux abricots secs, pomme et beurre'}],
+['start',38,['mar','tierra'],{es:'Brioche de vaca y bogavante a la parrilla',eu:'Behi eta abakando briochea parrillan',en:'Beef and grilled lobster brioche',fr:'Brioche de bœuf et homard grillé'}],
+['start',7,['mar','unit'],{es:'Croqueta de pulpo',eu:'Olagarro kroketa',en:'Octopus croquette',fr:'Croquette de poulpe'}],
+['start',21.8,['mar'],{es:'Croquetas de langostinos y cigalitas',eu:'Otarrainxka eta zigalatxoen kroketak',en:'Prawn and baby langoustine croquettes',fr:'Croquettes de crevettes et petites langoustines'}],
+['start',24,['mar'],{es:'Ensalada tibia de taco de bacalao confitado, berenjena, ajoblanco y cebollino',eu:'Bakailao tako konfitatuaren entsalada epela, berenjena, ajoblanco eta tipulina',en:'Warm salad of confit cod, aubergine, ajoblanco and chives',fr:'Salade tiède de morue confite, aubergine, ajoblanco et ciboulette'}],
+['start',25,['mar','tierra'],{es:'Vieira, panceta y puerro',eu:'Bieira, hirugiharra eta porrua',en:'Scallop, pancetta and leek',fr:'Saint-Jacques, pancetta et poireau'}],
+['start',13,['mar','unit'],{es:'Cigala envuelta en boletus edulis y pasta',eu:'Zigala boletus edulisen eta pastan bildua',en:'Langoustine wrapped in porcini and pasta',fr:'Langoustine enrobée de cèpes et de pâte'}],
+['start',21,['huerta'],{es:'Pochas estofadas con boletus edulis y xixas',eu:'Potxa erregosiak boletus edulis eta xixekin',en:'Stewed white beans with porcini and St George’s mushrooms',fr:'Cocos blancs mijotés aux cèpes et mousserons'}],
+['start',22.5,['tierra'],{es:'Mollejas de cordero, calabacines y caldo de garbanzos',eu:'Arkume-arandoiak, kalabazinak eta txitxirio salda',en:'Lamb sweetbreads, courgettes and chickpea broth',fr:'Ris d’agneau, courgettes et bouillon de pois chiches'}],
+['main',56,['mar','share'],{es:'Arroz con azafrán, langostinos y mejillones (para dos)',eu:'Arroza azafraiarekin, otarrainxkekin eta muskuiluekin (bi lagunentzat)',en:'Saffron rice with prawns and mussels (for two)',fr:'Riz au safran, crevettes et moules (pour deux)'}],
+['main',25,['mar'],{es:'Merluza a la parrilla con emulsión de refrito',eu:'Legatza parrillan, erre-emultsioarekin',en:'Grilled hake with garlic “refrito” emulsion',fr:'Merlu grillé, émulsion de refrito à l’ail'}],
+['main',27,['mar'],{es:'Rape asado con almejas',eu:'Zapo errea txirlekin',en:'Roast monkfish with clams',fr:'Lotte rôtie aux palourdes'}],
+['main',32,['tierra'],{es:'Solomillo de vaca con guarnición',eu:'Behi-azpizuna goarnizioarekin',en:'Beef tenderloin with garnish',fr:'Filet de bœuf et garniture'}],
+['main',55,['tierra','share'],{es:'Entrecot con su guarnición (para dos)',eu:'Entrekota goarnizioarekin (bi lagunentzat)',en:'Entrecôte with garnish (for two)',fr:'Entrecôte et garniture (pour deux)'}],
+['main',20.8,['tierra','huerta'],{es:'Pimiento verde relleno de rabo con jugo de setas y foie',eu:'Isatsez betetako piper berdea, perretxiko saltsa eta foiearekin',en:'Green pepper stuffed with oxtail, mushroom jus and foie gras',fr:'Poivron vert farci à la queue de bœuf, jus de champignons et foie gras'}],
+['des',9,['sweet'],{es:'Coulant de pistacho',eu:'Pistatxo coulanta',en:'Pistachio coulant',fr:'Coulant à la pistache'}],
+['des',8.5,['sweet'],{es:'Rulo de galletas con cremoso de avellanas',eu:'Gaileta erruloa hur krematsuarekin',en:'Biscuit roll with hazelnut cream',fr:'Roulé de biscuits, crémeux noisette'}],
+['des',9,['sweet'],{es:'Sorbete de piña colada',eu:'Piña colada sorbetea',en:'Piña colada sorbet',fr:'Sorbet piña colada'}],
+['des',8.5,['sweet'],{es:'Cubo cremoso de queso y membrillo con helado de leche',eu:'Gazta eta irasagar kubo krematsua, esne izozkiarekin',en:'Creamy cheese and quince cube with milk ice cream',fr:'Cube crémeux de fromage et coing, glace au lait'}],
+['des',10.5,['sweet'],{es:'Vainilla, yogur y cerezas (by Xabier Zabala e Iñigo Manterola)',eu:'Banilla, jogurta eta gereziak (Xabier Zabala eta Iñigo Manterola)',en:'Vanilla, yoghurt and cherries (by Xabier Zabala & Iñigo Manterola)',fr:'Vanille, yaourt et cerises (par Xabier Zabala et Iñigo Manterola)'}],
+['des',8.5,['sweet'],{es:'Miel, yogur y lima',eu:'Eztia, jogurta eta lima',en:'Honey, yoghurt and lime',fr:'Miel, yaourt et citron vert'}],
+['des',9,['sweet'],{es:'Tosta de frutos rojos, helado y espuma',eu:'Fruitu gorrien tosta, izozkia eta aparra',en:'Red berry toast, ice cream and foam',fr:'Tartine aux fruits rouges, glace et mousse'}]];
+const DEG=[{es:'Mini brioche de cigala',eu:'Zigala brioche txikia',en:'Mini langoustine brioche',fr:'Mini brioche de langoustine'},{es:'Croqueta de pulpo',eu:'Olagarro kroketa',en:'Octopus croquette',fr:'Croquette de poulpe'},{es:'Pochas, boletus y rabo',eu:'Potxak, onddoak eta buztana',en:'White beans, porcini and oxtail',fr:'Cocos, cèpes et queue de bœuf'},{es:'Almeja y buey de mar',eu:'Txirla eta itsas idia',en:'Clam and brown crab',fr:'Palourde et tourteau'},{es:'Flor de calabacín y queso',eu:'Kalabazin lorea eta gazta',en:'Courgette flower and cheese',fr:'Fleur de courgette et fromage'},{es:'Arroz, azafrán y langostino',eu:'Arroza, azafraia eta otarrainxka',en:'Rice, saffron and prawn',fr:'Riz, safran et crevette'},{es:'Bacalao, ajoblanco y cebollino',eu:'Bakailaoa, ajoblancoa eta tipulina',en:'Cod, ajoblanco and chives',fr:'Morue, ajoblanco et ciboulette'},{es:'Láminas de presa ahumada',eu:'Presa ketuaren xaflak',en:'Slices of smoked Iberian pork',fr:'Lamelles de presa ibérique fumée'},{es:'Yogur, limón y miel',eu:'Jogurta, limoia eta eztia',en:'Yoghurt, lemon and honey',fr:'Yaourt, citron et miel'},{es:'Regaliz y vainilla',eu:'Erregaliza eta banilla',en:'Liquorice and vanilla',fr:'Réglisse et vanille'}];
+const U={
+tCarta:{eu:'Karta',es:'Carta',en:'À la carte',fr:'À la carte'},tDeg:{eu:'Dastatze-menua',es:'Menú degustación',en:'Tasting menu',fr:'Menu dégustation'},tDay:{eu:'Eguneko menua',es:'Menú del día',en:'Daily menu',fr:'Menu du jour'},tWe:{eu:'Asteburuko menua',es:'Menú fin de semana',en:'Weekend menu',fr:'Menu du week-end'},
+all:{eu:'Dena',es:'Todo',en:'All',fr:'Tout'},search:{eu:'Bilatu platera…',es:'Buscar plato…',en:'Search a dish…',fr:'Chercher un plat…'},max:{eu:'Gehienez',es:'Hasta',en:'Up to',fr:'Jusqu’à'},
+none:{eu:'Ez dago iragazki horiekin bat datorren platerik.',es:'No hay platos con esos filtros.',en:'No dishes match those filters.',fr:'Aucun plat ne correspond à ces filtres.'},
+count:{eu:'plater',es:'platos',en:'dishes',fr:'plats'},
+vat:{eu:'%10 BEZa barne. Alergiak edo intolerantziak badituzu, galdetu gure taldeari plater bakoitzaz.',es:'10% IVA incluido. Si tienes alguna alergia o intolerancia, pregunta a nuestro equipo por cada plato.',en:'10% VAT included. If you have any allergy or intolerance, please ask our team about each dish.',fr:'TVA 10 % incluse. En cas d’allergie ou d’intolérance, demandez à notre équipe pour chaque plat.'},
+degP:{eu:'10 urrats · mahai osoari zerbitzatzen zaio',es:'10 pases · se sirve a mesa completa',en:'10 courses · served to the whole table',fr:'10 services · servi à toute la table'},
+degDrinks:{eu:'Edariak barne: Viña Bujanda (beltza), Pragustus (zuria), Lambrusco (gorrixka aparduna), ardo gorrixka, sagardoa eta ura.',es:'Bebidas incluidas: Viña Bujanda (tinto), Pragustus (blanco), Lambrusco (rosado espumoso), vino rosado, sidra y agua.',en:'Drinks included: Viña Bujanda (red), Pragustus (white), Lambrusco (sparkling rosé), rosé wine, cider and water.',fr:'Boissons comprises : Viña Bujanda (rouge), Pragustus (blanc), Lambrusco (rosé pétillant), vin rosé, cidre et eau.'},
+dayP:{eu:'Maitasunez egina, egunero berritua.',es:'Elaborado con mimo. Actualizado cada día.',en:'Made with care, updated every day.',fr:'Préparé avec soin, renouvelé chaque jour.'},
+weP:{eu:'Larunbat, igande eta jaiegunetan, eguerdian.',es:'Sábados, domingos y festivos al mediodía.',en:'Saturdays, Sundays and holidays, at lunch.',fr:'Samedis, dimanches et jours fériés, le midi.'},
+c1:{eu:'lehen plater',es:'primeros',en:'starters',fr:'entrées'},c2:{eu:'bigarren plater',es:'segundos',en:'mains',fr:'plats'},c3:{eu:'postre',es:'postres',en:'desserts',fr:'desserts'},
+incl:{eu:'Ardoa, sagardoa, ura eta ogia barne · %10 BEZa barne',es:'Incluye vino, sidra, agua y pan · 10% IVA incluido',en:'Wine, cider, water and bread included · 10% VAT included',fr:'Vin, cidre, eau et pain compris · TVA 10 % incluse'},
+choose:{eu:'Hiru aukera bakoitzetik bat aukeratzen duzu.',es:'Eliges uno de cada.',en:'You choose one of each.',fr:'Vous choisissez un de chaque.'},
+book:{eu:'Menu hau erreserbatu',es:'Reservar con este menú',en:'Book this menu',fr:'Réserver ce menu'},
+open:{eu:'Orain irekita',es:'Abierto ahora',en:'Open now',fr:'Ouvert'},closed:{eu:'Orain itxita',es:'Cerrado ahora',en:'Closed now',fr:'Fermé'},closedDay:{eu:'Itxita',es:'Cerrado',en:'Closed',fr:'Fermé'},
+noDay:{eu:'Egun horretan itxita gaude',es:'Ese día estamos cerrados',en:'We’re closed that day',fr:'Fermé ce jour-là'},
+mAny:{eu:'Oraindik ez dakit',es:'Aún no lo sé',en:'Not sure yet',fr:'Je ne sais pas encore'},
+lunch:{eu:'Eguerdia',es:'Mediodía',en:'Lunch',fr:'Midi'},dinner:{eu:'Gaua',es:'Noche',en:'Dinner',fr:'Soir'}};
+const AW=[
+ {i:{eu:'Repsol Gida',es:'Guía Repsol',en:'Repsol Guide',fr:'Guide Repsol'},b:{eu:'Eguzki 1',es:'1 Sol',en:'1 Sun',fr:'1 Soleil'},s:{eu:'Lehenik Gomendatua, gero Eguzki batekin aitortua.',es:'Primero Recomendado y después reconocido con un Sol.',en:'First Recommended, then awarded one Sun.',fr:'D’abord Recommandé, puis distingué d’un Soleil.'}},
+ {i:{eu:'Sariak',es:'Premios',en:'Awards',fr:'Prix'},b:{eu:'Gipuzkoako produktuaren tratamendu onena',es:'Mejor Cocinero por el Tratamiento al Producto de Gipuzkoa',en:'Best Chef for the Treatment of Gipuzkoa Produce',fr:'Meilleur cuisinier pour le traitement du produit de Gipuzkoa'},s:{eu:'Xabier Zabalari emana.',es:'Concedido a Xabier Zabala.',en:'Awarded to Xabier Zabala.',fr:'Décerné à Xabier Zabala.'}},
+ {i:{eu:'Euskadi Gastronomika',es:'Euskadi Gastronomika',en:'Euskadi Gastronomika',fr:'Euskadi Gastronomika'},b:{eu:'Produktu-klubeko kidea',es:'Miembro del club de producto',en:'Member of the product club',fr:'Membre du club de produit'},s:{eu:'Euskadiko turismo gastronomikoaren sarea.',es:'La red de turismo gastronómico de Euskadi.',en:'The Basque Country’s food-tourism network.',fr:'Le réseau du tourisme gastronomique basque.'}}];
+// horario 0=domingo
+const H={0:[[13.5,15.5]],1:null,2:[[13.5,15.5]],3:[[13.5,15.5]],4:[[13.5,15.5]],5:[[13.5,15.5],[20.5,22]],6:[[13.5,15.5],[20.5,22]]};
+const DN={eu:['Igandea','Astelehena','Asteartea','Asteazkena','Osteguna','Ostirala','Larunbata'],es:['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'],en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],fr:['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi']};
+const t=k=>(T[k]||U[k])[L];
+const eur=n=>n.toLocaleString(L==='en'?'en-GB':'es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let tab='carta',f='all',q='',max=60;
+function drawTabs(){
+  const tabs=[['carta','tCarta'],['deg','tDeg'],['day','tDay'],['we','tWe']];
+  $('#tabs').innerHTML=tabs.map(([k,l])=>`<button class="tab" role="tab" aria-selected="${k===tab}" data-t="${k}">${t(l)}</button>`).join('');
+  $$('.tab').forEach(b=>b.onclick=()=>{tab=b.dataset.t;drawTabs();drawPanel()});
+}
+function drawPanel(){
+  const P=$('#panel');
+  if(tab==='carta'){
+    P.innerHTML=`<div class="tools"><div class="chips" style="display:flex;flex-wrap:wrap;gap:8px">${['all','mar','tierra','huerta','share','sweet'].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${k===f}">${k==='all'?t('all'):TAG[k][L]}</button>`).join('')}</div>
+      <div class="search"><input id="q" type="search" placeholder="${t('search')}" value="${esc(q)}" aria-label="${t('search')}"></div>
+      <div class="range"><span>${t('max')}</span><input type="range" id="max" min="8" max="60" step="1" value="${max}" aria-label="${t('max')}"><output id="mo">${max} €</output></div></div>
+      <div class="mcols" id="list"></div><p class="note" id="cnt"></p><p class="note">${t('vat')}</p>`;
+    $$('.chip').forEach(b=>b.onclick=()=>{f=b.dataset.f;$$('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));drawList()});
+    $('#q').oninput=e=>{q=e.target.value;drawList()};
+    $('#max').oninput=e=>{max=+e.target.value;$('#mo').textContent=max+' €';drawList()};
+    drawList();
+  }else if(tab==='deg'){
+    P.innerHTML=`<div class="menubox"><div><h3>${t('tDeg')}</h3><p class="note" style="margin:0 0 16px">${t('degP')}</p><ol>${DEG.map(d=>`<li>${d[L]}</li>`).join('')}</ol></div>
+      <div><div class="price">67 €<small>${t('degP')}</small></div><p class="note">${t('degDrinks')}</p><p class="note">${t('vat')}</p><a class="btn c" href="#reservar" data-m="deg">${t('book')}</a></div></div>`;
+  }else{
+    const we=tab==='we';
+    P.innerHTML=`<div class="menubox"><div><h3>${t(we?'tWe':'tDay')}</h3><p class="lead2" style="font-size:16px;margin:0">${t(we?'weP':'dayP')}</p>
+      <div class="courses"><div><b>5</b>${t('c1')}</div><div><b>5</b>${t('c2')}</div><div><b>5</b>${t('c3')}</div></div><p class="note" style="margin:0">${t('choose')}</p></div>
+      <div><div class="price">${eur(we?36.9:25.5)}<small>${t('incl')}</small></div><p style="margin-top:22px"><a class="btn c" href="#reservar" data-m="${tab}">${t('book')}</a></p></div></div>`;
+  }
+}
+function drawList(){
+  const ql=q.trim().toLowerCase();
+  const items=D.filter(([c,p,tg,n])=>(f==='all'||tg.includes(f))&&p<=max&&(!ql||Object.values(n).some(x=>x.toLowerCase().includes(ql))));
+  let html='',last='';
+  for(const [c,p,tg,n] of items){if(c!==last){html+=`<div class="cat">${CAT[c][L]}</div>`;last=c}
+    html+=`<div class="dish"><span class="n">${esc(n[L])}</span><span class="p">${eur(p)}</span><span class="m">${tg.map(x=>`<span class="tg">${TAG[x][L]}</span>`).join('')}</span></div>`}
+  $('#list').innerHTML=html||`<p class="empty">${t('none')}</p>`;
+  $('#cnt').textContent=`${items.length} / ${D.length} ${t('count')}`;
+}
+const fmt=h=>String(Math.floor(h)).padStart(2,'0')+':'+(h%1?'30':'00');
+function drawHours(){
+  const td=new Date().getDay();
+  $('#hours').innerHTML=[2,3,4,5,6,0,1].map(d=>`<tr class="${d===td?'today':''}"><td>${DN[L][d]}</td><td>${H[d]?H[d].map(r=>fmt(r[0])+'–'+fmt(r[1])).join(' · '):t('closedDay')}</td></tr>`).join('');
+  const n=new Date(),h=n.getHours()+n.getMinutes()/60,open=(H[td]||[]).some(r=>h>=r[0]&&h<r[1]);
+  const s=$('#status');s.className='status'+(open?' on':'');s.textContent=t(open?'open':'closed');
+}
+const TAGS=[{es:'Cocina de temporada y trato de casa',eu:'Sasoiko sukaldaritza eta etxeko tratua',en:'Seasonal cooking and a family welcome',fr:'Cuisine de saison et accueil familial'}];
+const tg=1;
+function drawTag(){$('#tagline').textContent=TAGS[0][L]}
+function render(){
+  document.documentElement.lang=L;
+  $$('[data-i]').forEach(el=>{const k=el.dataset.i;if(T[k])el.textContent=T[k][L]});
+  $('#tl').innerHTML=TL.map(x=>`<li><span class="yr">${x.y[L]}</span><h3>${x.h[L]}</h3><p>${x.p[L]}</p></li>`).join('');
+  $('#awards').innerHTML=AW.map(a=>`<div class="aw"><span class="ic">${a.i[L]}</span><b>${a.b[L]}</b><span>${a.s[L]}</span></div>`).join('');
+  $$('.lsel').forEach(x=>x.value=L);$$('.dlbtns button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+  drawTabs();drawPanel();drawHours();drawTag();
+}
+function setL(v){L=v;try{localStorage.setItem('kk-lang',L)}catch(e){}render()}
+$$('.lsel').forEach(x=>x.onchange=()=>setL(x.value));
+$$('.dlbtns button').forEach(b=>b.onclick=()=>setL(b.dataset.l));
+const bur=$('.burger'),dr=$('#drawer');
+function menu(o){document.body.classList.toggle('menu-open',o);bur.setAttribute('aria-expanded',o);dr.setAttribute('aria-hidden',!o);if(o)$('#dclose').focus();else bur.focus()}
+bur.onclick=()=>menu(true);$('#dclose').onclick=()=>menu(false);$('#scrim').onclick=()=>menu(false);
+$$('.dnav a').forEach(a=>a.addEventListener('click',()=>{document.body.classList.remove('menu-open');bur.setAttribute('aria-expanded',false);dr.setAttribute('aria-hidden',true)}));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('menu-open'))menu(false)});
+const fab=$('.fab');const io=new IntersectionObserver(es=>es.forEach(en=>fab.classList.toggle('hide',en.isIntersecting)),{threshold:.12});io.observe($('#top'));
+function navLang(){for(const x of (navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'es'])){const c=String(x).toLowerCase().slice(0,2);if(['eu','es','en','fr'].includes(c))return c}return 'es'}
+L=navLang();try{L=localStorage.getItem('kk-lang')||L}catch(e){}
+render();
+
+}
+</script>
+</body>
+</html>
